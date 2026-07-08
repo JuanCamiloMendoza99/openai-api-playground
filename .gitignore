@@ -1,0 +1,29 @@
+# ---- Secrets ----
+# Never commit real credentials. Copy .env.example to .env and add your key there.
+.env
+.env.*
+!.env.example
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- Node (only relevant if the web client is added later) ----
+node_modules/
+.next/
+
+# ---- Generated media (reproducible by running the scripts) ----
+03-image-generation/generated_image.png
+04-text-to-speech/speech.mp3
+05-speech-to-text/*.mp3
+
+# ---- OS / editor / tooling noise ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/settings.local.json

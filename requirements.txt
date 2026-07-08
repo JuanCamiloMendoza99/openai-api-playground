@@ -1,0 +1,6 @@
+# Python dependencies for every module in this repository.
+# Install with:  pip install -r requirements.txt
+
+openai>=1.66        # OpenAI Python SDK (Chat Completions + Responses API)
+python-dotenv>=1.0  # Loads the OPENAI_API_KEY from the local .env file
+requests>=2.31      # Used by the function-calling example to call a weather API
